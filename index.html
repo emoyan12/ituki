@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-like Timeline</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- Sidebar Navigation -->
+        <header class="sidebar">
+            <div class="nav-links">
+                <a href="#" class="nav-item logo"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" class="nav-item active"><i class="fa-solid fa-house"></i> <span>ホーム</span></a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-magnifying-glass"></i> <span>検索</span></a>
+                <a href="#" class="nav-item"><i class="fa-regular fa-bell"></i> <span>通知</span></a>
+                <a href="#" class="nav-item"><i class="fa-regular fa-envelope"></i> <span>メッセージ</span></a>
+                <a href="#" class="nav-item"><i class="fa-regular fa-bookmark"></i> <span>ブックマーク</span></a>
+                <a href="#" class="nav-item"><i class="fa-regular fa-user"></i> <span>プロフィール</span></a>
+                <button class="post-btn">ポストする</button>
+            </div>
+            <div class="user-profile">
+                <div class="avatar">
+                    <img src="https://abs.twimg.com/sticky/default_profile_images/default_profile_400x400.png" alt="User">
+                </div>
+                <div class="user-info">
+                    <div class="name">ゲストユーザー</div>
+                    <div class="handle">@guest</div>
+                </div>
+                <i class="fa-solid fa-ellipsis"></i>
+            </div>
+        </header>
+
+        <!-- Main Timeline -->
+        <main class="timeline">
+            <div class="header">
+                <h2>ホーム</h2>
+                <div class="tabs">
+                    <div class="tab active">おすすめ</div>
+                    <div class="tab">フォロー中</div>
+                </div>
+            </div>
+
+            <!-- Post Composer Placeholder -->
+            <div class="composer">
+                <div class="avatar">
+                    <img src="https://abs.twimg.com/sticky/default_profile_images/default_profile_400x400.png" alt="User">
+                </div>
+                <div class="composer-content">
+                    <input type="text" placeholder="いまどうしてる？">
+                    <div class="composer-actions">
+                        <div class="icons">
+                            <i class="fa-regular fa-image"></i>
+                            <i class="fa-solid fa-square-poll-horizontal"></i>
+                            <i class="fa-regular fa-face-smile"></i>
+                            <i class="fa-regular fa-calendar-check"></i>
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <button class="post-btn small" disabled>ポストする</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="loading" class="loading">
+                <div class="spinner"></div>
+            </div>
+
+            <!-- Tweet Feed Container -->
+            <div id="feed" class="feed">
+                <!-- Tweets will be dynamically injected here -->
+            </div>
+        </main>
+
+        <!-- Right Sidebar (Trends/Suggestions) -->
+        <aside class="right-sidebar">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="検索">
+            </div>
+
+            <div class="trends">
+                <h3>いまどうしてる？</h3>
+                <div class="trend-item">
+                    <div class="trend-category">トレンド</div>
+                    <div class="trend-name">#Xのようなタイムライン</div>
+                    <div class="trend-posts">1.2万 posts</div>
+                </div>
+                <div class="trend-item">
+                    <div class="trend-category">テクノロジー · トレンド</div>
+                    <div class="trend-name">Yahooリアルタイム検索API</div>
+                    <div class="trend-posts">5,432 posts</div>
+                </div>
+                <div class="trend-item">
+                    <div class="trend-category">プログラミング</div>
+                    <div class="trend-name">JavaScript</div>
+                    <div class="trend-posts">24万 posts</div>
+                </div>
+                <a href="#" class="show-more">さらに表示</a>
+            </div>
+        </aside>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
